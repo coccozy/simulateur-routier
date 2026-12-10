@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "simulateur-routier"
+version = "1.0.0"
+description = "Package Python de simulation de trafic routier avec gestion des feux de circulation"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+  { name = "Aziz Benkhlil" }
+]
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
